@@ -14,7 +14,7 @@
   h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .25rem; text-wrap: balance; }
   h2 { font: 600 1rem/1.3 system-ui, -apple-system, "Segoe UI", sans-serif; letter-spacing: .02em; margin: 2.2rem 0 .4rem; }
   p { margin: 0 0 .9rem; }
-  ul { margin: 0 0 .9rem; padding-left: 1.25rem; }
+  ul, ol { margin: 0 0 .9rem; padding-left: 1.25rem; }
   li { margin: 0 0 .35rem; }
   .date { color: var(--muted); font: .9rem/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; margin-bottom: 2rem; }
   a { color: var(--link); }
@@ -24,10 +24,10 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="date">Knife Hit RPG, a game for Android by onepunchapp. Last updated 26 December 2026.</p>
+  <p class="date">Knife Hit RPG, a game for Android by onepunchapp. Last updated 29 December 2026.</p>
   <p>Knife Hit RPG keeps your game on our own server, under an account the game makes for you. This page explains what our server keeps, what the game keeps on your phone, what goes to Google, Unity and Meta, and how to delete it all. The game never shows an ad by itself: an ad plays only when you choose to watch one for a reward.</p>
   <h2>Your account and our server</h2>
-  <p>The first time you open the game, it makes an account for you on our server. You don't type an email or a password. Instead, your phone makes a long random key, kept locked on your phone. If your phone backs up to your Google account and has a screen lock, the key is also kept in that backup, locked with your screen lock so that only your phone can read it, so the game finds your account again after you reinstall it. Our server keeps only a scrambled form of it. If you are signed in to Google Play Games, the game also links your account to your Google Play Games player, so it can find your game again after an uninstall or on a new phone. For that, our server asks Google once for your Google Play Games player number and keeps it. It gets no access to your Google account. Settings shows your Player ID, a short code that names your account to us.</p>
+  <p>The first time you open the game, it makes an account for you on our server. You don't type an email or a password. Instead, your phone makes a long random key, kept locked on your phone. If your phone backs up to your Google account and has a screen lock, the key is also kept in that backup, locked with your screen lock so that only your phone can read it, so the game finds your account again after you reinstall it. Our server keeps only a scrambled form of it. If you are signed in to Google Play Games, the game also links your account to your Google Play Games player, so it can find your game again after an uninstall or on a new phone. For that, our server asks Google once for your Google Play Games player number and keeps it. It gets no access to your Google account. Settings shows your Player ID, a short code that names your account to us. You can give it to a friend, so they can find you in the game.</p>
   <p>Our server keeps your game, so that it can't be lost or changed on the phone. That means:</p>
   <ul>
     <li>your progress: your heroes, gear, looks, upgrades, coins, gems, chapters, runs and fights, and settings such as the speed of a fight;</li>
@@ -35,6 +35,8 @@
     <li>the player name you choose, and each change to it (below);</li>
     <li>if you open the arena: your arena standing (your league, your group each week, your points and when you reached them, the best league you ever reached and last week's place), a copy of your hero as it fights, which other players fight when they attack you, and a record of each arena fight you fought or that was fought against you (below);</li>
     <li>if you open the World Boss: your group each week, your tries and the damage you did, and the same copy of your hero, to show your hero and your power to that group;</li>
+    <li>your friends, the requests you sent and got, the players you blocked, your duels with friends, and your hunts on the Bounty Board (below);</li>
+    <li>your guild, what you do in it, and what you write in its chat (below);</li>
     <li>each bug report you send from Settings, under Report a bug: the words you type, the screen you sent it from, the game's version and when you sent it, kept with your account and sent to us by email, so we can find and fix what went wrong. Only we read them;</li>
     <li>if the game waits long for our server or can't reach it, a report the game sends by itself, kept with your account: the last lines of the game's own log, what it was waiting for and for how long, how each try to reach our server ended, whether you were on Wi-Fi or mobile data, and whether a VPN, a private DNS, a login page or data saver was on. If it can't be sent then, your phone keeps it and sends it at a later start;</li>
     <li>your purchases (below);</li>
@@ -67,17 +69,70 @@
   <p>When another player fights you in the arena, they fight a copy of your hero that our server keeps, even while you are away. Each arena fight is kept on our server: who fought, who won, the points each side moved, when it took place, and the fight itself, so the two players in it can watch it again. Only those two can. A fight is kept for at most 30 days, and is deleted sooner once it is not among the 50 newest of either player in it.</p>
   <p>Some of the players you meet in the arena are run by the game. Their names come from the same made-up names, and they are never built from another player.</p>
   <p>In the star ranking, players see your name, your hero and how many stars you have. In the World Boss's weekly group, they see your name, your hero, your power and the damage you did that week. Some players in that group are run by the game.</p>
-  <p>They never see your account, your Player ID or your Google Play Games player, in any of these lists. A player whose account is closed for cheating is left off the tower's board, the star ranking, the World Boss's group, the arena's boards and its rivals, and has no profile; in your arena records and their replays, they show under a made-up name instead of the one they chose.</p>
+  <p>The game never shows them your account, your Player ID or your Google Play Games player, in any of these lists. A player whose account is closed for cheating is left off the tower's board, the star ranking, the World Boss's group, the Bounty Board's list, the arena's boards and its rivals, can't be found or duelled as a friend, their lines in a guild chat are not shown, and has no profile; in your arena records and their replays, they show under a made-up name instead of the one they chose.</p>
   <p>If you see a name that is offensive or tells who someone is, tap Report on their profile, or write to us at <a href="mailto:support@knifehitrpg.com">support@knifehitrpg.com</a> with the name and where you saw it. We can put any player's name back to a made-up one. When you tap Report, our server keeps the report for 180 days, then deletes it. A report holds the name you reported and who reported it, and other players never see it.</p>
+  <h2>Friends</h2>
+  <p>In Friends you can look for other players, ask them to be friends, and duel your friends.</p>
+  <p><b>How players find you.</b> Any player with Friends open can find you by typing your player name or your Player ID. This works even if Friends is not open for you yet. The game may also suggest you to players about as strong as you, if you have opened the arena and played in the last 14 days. Our server does not keep the words you type to find a player. It keeps a scrambled form of your game's last request, and the answer to it, until the next one.</p>
+  <p><b>What they see:</b> your player name, your hero and its look, and your power. If they tap you, they see your profile. The game never shows them your Player ID; anyone who has it got it from you.</p>
+  <p><b>Your friends here are players you added in the game.</b> The game never reads the contacts on your phone.</p>
+  <p><b>Only you see your lists:</b> your friends, the requests you got and the players you blocked. A player you ask sees that you asked.</p>
+  <p><b>Duels.</b> A friend can duel a copy of your hero, even while you are away. Our server keeps who asked, who won, both heroes and their power, when it took place, and the duel itself. Only the two of you can see it and watch it again. A duel is kept for at most 30 days, and goes sooner once it is not among the 50 newest of either player.</p>
+  <p><b>Your choices.</b></p>
+  <ul>
+    <li>You can turn down a request. The other player is not told. A request goes away by itself after 7 days.</li>
+    <li>You can remove a friend. Duels you already had stay in both your lists.</li>
+    <li>You can block a player on their profile. They can no longer ask to be your friend or duel you as a friend, and your friendship and your duels with each other are deleted. They are not told. They can still see your name and your profile, as every player can. You may still meet in the arena.</li>
+    <li>You can't hide from being found. Your player name is what others see, so please don't use your real name.</li>
+  </ul>
+  <h2>Guilds</h2>
+  <p>You can start a guild, join one, and talk with its members.</p>
+  <p><b>What any player with guilds open can see:</b> every guild's name, badge, Guild ID, level, notice and number of members. If they look at a guild, they also see its members: your player name, your hero and its look, your power, your role, what you donated this week, and how many days ago you last played. They can tap you to see your profile.</p>
+  <p><b>What only your guild sees:</b> your lines in the guild chat, your damage to the Guild Boss this week and how many tries you made today, and the guild's log: who joined, left or was removed, who got which role, and whose donation or fight moved the guild on. The log keeps the newest 50 entries, for at most 30 days.</p>
+  <p><b>If you ask to join a guild,</b> its Leader and Vice Leaders see your player name, your hero and its look, your power and how many days ago you last played. A request goes away by itself after 7 days, and a day after it was turned down.</p>
+  <p><b>The guild chat.</b> Only members of your guild can read it, and only the lines written since they joined. Every line shows your player name, your hero, your role and when you wrote it. Before a line is shown, our server checks it by itself: rude words, links, email addresses and phone numbers are covered with stars, and some lines are not taken at all. We keep the line as the others see it, not as you typed it.</p>
+  <p><b>How long lines are kept:</b> at most 30 days, and only the newest 500 of each guild. Old lines are cleared once a day. A line that was removed is no longer shown to anyone, and is deleted from our server with the others. If you leave the guild, you can't read its chat any more; your lines stay there until they are cleared. For up to 8 days more, a copy can still be in a backup or in the last answer our server gave a phone.</p>
+  <p><b>If someone reports a line,</b> our server keeps a copy of it, of up to five lines near it, of who wrote them and who reported it. <b>We read it</b> to decide what to do. The copy is deleted 180 days after the last report of that line. A report of a guild's name or notice is kept for 180 days too, with the words and who reported it. Other players never see who reported.</p>
+  <p><b>If a guild closes,</b> its notice is deleted within a day. Its name stays.</p>
+  <p><b>Your choices.</b></p>
+  <ul>
+    <li>You can block the writer of a line. You no longer see their lines, and everything under "Friends" about blocking counts too. They are not told, and they can still read yours.</li>
+    <li>You can report any line that is not yours, and any guild's name or notice.</li>
+    <li>You can leave your guild at any time. A Leader hands the guild over first.</li>
+    <li>Please don't write your real name, or anything private, in the chat or in a notice.</li>
+  </ul>
+  <p>Our server also keeps, while you have an account: your guild and your role, your donations, which guilds removed you, what you bought in the guild shop, how far you read the chat, when you accepted the chat rules, and, if we ever stopped you from writing, when and why. Your weeks against the Guild Boss are kept for about 8 weeks, and a gift for 30 days after you took it or it ran out.</p>
+  <h2>The Bounty Board</h2>
+  <p>If you hunt on the Bounty Board, your best hunt of the day goes on that day's list. Other players with the board open can see your player name, your hero and its look, your place, your points, how many fights you won, how long your last fight took and the marks you earned. Players whose own hunt of that day has ended can also see the cards you took. Some hunters on the list are run by the game. Our server keeps a finished hunt for about 30 days.</p>
   <h2 id="name-rules">Name rules</h2>
-  <p>Every player can see your player name, so it must not hold:</p>
+  <p>Every player can see your player name and your guild's name, so they must not hold:</p>
   <ul>
     <li>slurs, insults or rude words;</li>
     <li>a pretence of being someone else, such as another player, a famous person or us.</li>
   </ul>
-  <p>A name that breaks these rules is put back to a made-up one. To report one, tap Report on that player's profile.</p>
+  <p>A player name that breaks these rules is put back to a made-up one, and a guild's name to a plain one. To report one, tap Report on that player's profile, or on the guild.</p>
+  <h2 id="chat-rules">Chat rules</h2>
+  <p>These rules are for everything you write in the guild chat, and for a guild's notice. You accept them before your first line.</p>
+  <ol>
+    <li><b>Be kind.</b> No insults, threats or hate. Never tell anyone to hurt themselves.</li>
+    <li><b>No rude or sexual words.</b> Also not spelled in a way that hides them.</li>
+    <li><b>Never share private details:</b> phone numbers, addresses, passwords. Yours or anyone's.</li>
+    <li><b>No ads, links or selling.</b></li>
+    <li><b>Don't pretend to be someone else,</b> such as another player, a famous person or us.</li>
+    <li><b>Help us keep the chat good.</b> Hold a line to report the line or block the writer. A report goes to us, not to your guild, and the writer is not told who sent it.</li>
+  </ol>
+  <p><b>What happens when a line breaks the rules</b></p>
+  <ul>
+    <li>Our server covers rude words, links, email addresses and phone numbers with stars, and does not take some lines at all.</li>
+    <li>A line that several members reported is hidden until we have looked at it.</li>
+    <li>We read reports, with the lines near the reported one. We may remove the line, and we may stop its writer from writing in any guild, for a while or for good. They can still read and play.</li>
+    <li>The guild's Leader and Vice Leaders may also remove a line, and stop a member from writing in their guild for a day.</li>
+    <li>We may clear a notice, give a guild a plain name instead of its own, or close a guild.</li>
+  </ul>
+  <p>If you think we made a mistake, write to us at <a href="mailto:support@knifehitrpg.com">support@knifehitrpg.com</a>.</p>
+  <p>When these rules change, the game shows them to you again before your next line.</p>
   <h2>What stays on your phone</h2>
-  <p>The game keeps a copy of your game and settings, such as the sound volume, in its own folder on your phone, so it starts quickly and can carry on when the connection drops. Android may include that folder in your phone's own backup to your Google account.</p>
+  <p>The game keeps a copy of your game and settings, such as the sound volume, in its own folder on your phone, so it starts quickly and can carry on when the connection drops. From version 1.7.0 on, it also keeps the last internet address where it found our server, so it can reach us when your phone can't look that address up. A report about a long wait that could not be sent stays there too, until a later start sends it. So does an error report. Android may include that folder in your phone's own backup to your Google account.</p>
   <h2>Your saved game in Google Play Games</h2>
   <p>When the game starts, it signs you in to Google Play Games, Google's games service on your phone, and keeps a copy of your game in your Google Play Games saved games. Google keeps it with your Google account, under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>, and we cannot see it.</p>
   <h2>Crash reports</h2>
@@ -89,6 +144,7 @@
     <li>if the error came from our server, the code of that request, so we can find it in our server's records.</li>
   </ul>
   <p>It never carries your name, your Player ID or your account. Unity handles it for us under <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity's Game Player and App User Privacy Policy</a>.</p>
+  <p>The game also tells our own server when it meets an error, stops or closes by itself, so we hear of it at once. That report carries what went wrong and where in the game's code, the game's version, the screen you were on, your place in the run (the chapter, the day, the card and your answer to it), and what happened next: whether the game went on, after how many taps and seconds, and what you tapped if it offered to load your run again. It doesn't carry your name, your Player ID or your account, and we don't keep your internet address with it. We delete it 90 days after the error was last seen.</p>
   <h2>Ads, only when you choose</h2>
   <p>An ad plays only when you tap a button that offers a reward for watching one. The ads come through Unity LevelPlay, Unity's ad service, which picks each ad from Unity Ads, Unity's own ad network, and, until the end of 2026, from ironSource Ads, Unity's other ad network.</p>
   <p>While the game is open, the ad service keeps an ad ready in case you want one. For that, and when an ad plays, it receives:</p>
@@ -114,14 +170,21 @@
     <li>each fight you win: which fight it was, its boss, how many seconds it took and how much health you had left;</li>
     <li>each card you pick, with the cards you passed over, and each talent you buy, with its level and its price in coins;</li>
     <li>how each run ends (won, lost or given up) and how long it lasted;</li>
-    <li>each offer of an ad for a reward (to open the daily or the bonus chest, open a Silver, Gold or Legendary Chest or get free coins in the shop, refill your energy, enter the gear dungeon, the key dungeon or the lair, or get Blueprints on the gear page): when it shows, when you take it and when the reward comes;</li>
+    <li>each offer of an ad for a reward, such as a chest, free coins, energy or one more try: when it shows, when you take it, when the ad could not play, when the reward comes and how long that took;</li>
     <li>each ad you watch, with what it earned us (in US dollars, as our ad service reports it) and the ad network that showed it;</li>
-    <li>each purchase: what you bought, its price in euros, and Google Play's order number;</li>
+    <li>each purchase: what you bought, where in the game, its price in euros, and Google Play's order number;</li>
     <li>the gems you spend, and on what;</li>
-    <li>each try at the tower, the dungeons, the lair and the arena (for an arena fight: whether you won, your league, and whether its ticket was the day's free one), and each sweep;</li>
+    <li>each try at the tower, the dungeons, the lair and the arena (for an arena fight: whether you won, your league, and whether its ticket was the day's free one), and each sweep; when the tower climbs by itself, how many floors it fought and why it stopped;</li>
     <li>what you do in the World Boss (when you open it, each try with its boss, the cards you picked and the damage you did, and the chest you take) and with the stars (when you see or open them, the stars you earn and the gems you collect);</li>
+    <li>what you do on the Bounty Board: when you open it, your hunts and their fights, the cards you pick, the chests you take, and when you look at another hunter's cards;</li>
+    <li>the shop and the offers you see, such as packs, the Gem Jar and the pass: when you open and close them, what brought you there, how long they were open, and whether you bought;</li>
+    <li>what you do at the Caravan: when you open it, what you buy, and when you ask for new deals;</li>
+    <li>the gifts you claim in the sign-in week and at the Carnival;</li>
+    <li>your answer when the game asks to send you reminders, and when a reminder brought you back;</li>
+    <li>how long you waited: for our server, for Google, for an ad's reward, or for the road to go on; and a fight that did not start as it should;</li>
+    <li>if you played before the game had our server: how your old game came over, and how far you had come;</li>
     <li>with each run you start: your talents, your gear, your heroes' mastery, and whether you have the monthly card, the lifetime card or the paid pass;</li>
-    <li>when you leave the game: the screen you were on, how long you were on it, how long since your last tap, how long you played that time, your last result, the day of play, the fight and the run you were on, and how quickly the game loaded and how smoothly it ran;</li>
+    <li>when you leave the game: the screen you were on, how long you were on it, which windows you opened, how long since your last tap, how long you played that time, your last result, the day of play, the fight and the run you were on, and how quickly the game loaded and how smoothly it ran;</li>
     <li>your first steps in the game, such as your first throw, your first chest and the first time you open the talents or the treasury;</li>
     <li>when you open and close the game;</li>
     <li>the errors the game meets, and the screen you were on;</li>
@@ -131,30 +194,31 @@
   <p>When it shares, the random number for you as a player is also kept on our server with your account. When it doesn't share, the game makes a new random number that is never sent to Unity Analytics; our server keeps it with your account.</p>
   <p>It never sends your name or your player name. We use it to balance the game: to see which heroes, cards and talents work, and where runs end. Unity handles it for us under <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity's Game Player and App User Privacy Policy</a>.</p>
   <p>When it shares, the game also tells Google (through Firebase Analytics) and Meta (through Facebook's app events) that it was installed and opened, so our ads on Google, Facebook and Instagram can be counted and shown to people likely to enjoy the game. It also tells our server once which link or ad brought you to the game (the note Google Play gives the game at install). When that was one of our ads on Facebook or Instagram, our server reads the campaign, ad set and ad from it and keeps them with your account. We send it to no one. Google also gets the game events listed above, with the random number for you as a player, and its part of the game notes by itself the purchases you make, the screens you open and how long you play. Meta gets these from the game: when you finish your first run, each ad you choose to watch, with what that ad earned us, each purchase you make, with which item and what you paid, and when you reach some points in the game, such as beating chapter 3. With them go your phone's advertising ID, its model and Android version, your IP address and the game's version. Google handles it under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>, Meta under <a href="https://www.facebook.com/privacy/policy/">Meta's Privacy Policy</a>.</p>
-  <p>If you say no in Google's form, or turn the switch off, the game sends nothing to Unity Analytics, Google or Meta. Only the crash reports (above) still go to Unity, without the random number for you as a player. You can change your answer any time in Settings: under Ad choices in the European Union, the UK and Switzerland, with the Share play data switch everywhere else.</p>
+  <p>If you say no in Google's form, or turn the switch off, the game sends nothing to Unity Analytics, Google or Meta. Only the crash reports (above) still go: to Unity, without the random number for you as a player, and to our own server. You can change your answer any time in Settings: under Ad choices in the European Union, the UK and Switzerland, with the Share play data switch everywhere else.</p>
   <h2>Checking the time</h2>
-  <p>Each time you open the game or come back to it, it asks Google's website (www.google.com) for the current time, so that moving your phone's clock forward cannot bring gifts and timers early. The question carries nothing about you or your game; like any visit to a website, it shows Google your phone's internet address. The game also reads the time from our server's answers. Google handles the question under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
+  <p>Versions of the game before 1.7.0 ask Google's website (www.google.com) for the current time each time you open the game or come back to it, so that moving your phone's clock forward cannot bring gifts and timers early. The question carries nothing about you or your game; like any visit to a website, it shows Google your phone's internet address. Google handles it under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. From version 1.7.0 on, the game reads the time only from our own server.</p>
   <h2>Keeping it safe</h2>
-  <p>Everything the game sends goes over an encrypted connection. Our server and its database are reached only through it, and the database is stored encrypted. We see your game on our server only to run it, to answer you when you write to us, to stop cheating, and to understand how the game is played so we can improve it. We see what you share about how you play on Unity's, Google's and Meta's dashboards, the crash reports on Unity's, each order on Google Play (what was bought, when, its price and the country), and totals of the ads watched. We never see your card, and we never sell your information. Google, Unity and Meta may handle it in the United States and other countries, under their own policies.</p>
+  <p>Everything the game sends goes over an encrypted connection. Our server and its database are reached only through it, and the database is stored encrypted. We see your game on our server only to run it, to answer you when you write to us, to look at what players report, to stop cheating, and to understand how the game is played so we can improve it. We see what you share about how you play on Unity's, Google's and Meta's dashboards, the crash reports on Unity's, each order on Google Play (what was bought, when, its price and the country), and totals of the ads watched. We never see your card, and we never sell your information. Google, Unity and Meta may handle it in the United States and other countries, under their own policies.</p>
   <h2>Google Play</h2>
   <p>Google Play downloads and updates the game under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. Google shows us counts that name no one, such as how many people installed the game and, from phones whose owners chose to share it with Google, how often it crashed.</p>
   <p>The game may ask you to rate it on Google Play. The rating opens in Google's own window: what you write there goes to Google under its policy, and the game gets nothing back.</p>
   <h2>Deleting your account</h2>
   <ul>
-    <li><b>In the game:</b> Settings, then Delete account. Our server deletes your account at once (if very many ask in one hour, the game asks you to try again a little later): your progress, your record of what you got and spent, the purchases you started and how each ended, your player name and its changes, your place on the tower's board, your arena standing, the copy of your hero that other players fight, and every arena fight you were in (they also leave the records of the players you fought), your place in the star ranking and in the World Boss's groups, your runs, your bug reports, your moved-in saved game, your link to Google Play Games, your phone's model, the country it reported and which ad brought you. The game then deletes your copy in Google Play Games and your account's key in your Google backup, asks Unity to delete what the game shared about how you play, and clears the game's files on your phone.</li>
+    <li><b>In the game:</b> Settings, then Delete account. Our server deletes your account at once (if very many ask in one hour, the game asks you to try again a little later): your progress, your record of what you got and spent, the purchases you started and how each ended, your player name and its changes, your place on the tower's board, your arena standing, the copy of your hero that other players fight, and every arena fight you were in (they also leave the records of the players you fought), your place in the star ranking and in the World Boss's groups, your friends, requests and blocks, your duels with friends (they also leave your friends' lists), your hunts and places on the Bounty Board, your place in your guild, your requests to join one, every line you wrote in a guild chat (also in the copies kept with reports), the reports you made, your donations, your damage to the Guild Boss, your guild gifts and what you bought in the guild shop, your runs, your bug reports, your moved-in saved game, your link to Google Play Games, your phone's model, the country it reported and which ad brought you. The game then deletes your copy in Google Play Games and your account's key in your Google backup, asks Unity to delete what the game shared about how you play, and clears the game's files on your phone.</li>
     <li><b>Without the game:</b> ask on our deletion page, <a href="https://jaedongwp.github.io/onepunchapp-privacy/knife-hit-rpg/delete/">https://jaedongwp.github.io/onepunchapp-privacy/knife-hit-rpg/delete/</a>. We check that the account is yours, and then delete it the same way.</li>
     <li><b>What we keep after a deletion:</b>
       <ul>
         <li>the record of each purchase, for as long as accounting law asks, for our accounts and to answer Google about refunds: the item, its price, when it was bought, Google's order number and purchase code, and, for an item that was used up, your old account's number, which leads nowhere once the account is gone. Ad-Free, the Lifetime Card, and heroes and skins bought on their own come back if you later play on the same Google Play account. Gems and packs don't.</li>
         <li>a note that the account was deleted, and when.</li>
         <li>In the arena, other players keep the points their fights with you moved. Nothing there names you.</li>
+        <li>the guild you were in, with its level, its name and its notice, also if you wrote them. Nothing there says who did. The guild's log may still say that someone joined or left, without your name. When a guild closes, its notice is deleted within a day; its name stays.</li>
         <li>if you played before the game had our server, the random number you played under may stay on a list from that time, with nothing of your game beside it, until we close that list.</li>
       </ul>
     </li>
-    <li><b>Our backups</b> hold a deleted account for up to 7 days, and then it is gone from them too.</li>
+    <li><b>Our backups</b> hold a deleted account for up to 7 days, and then it is gone from them too. The last answer our server gave another player's phone can hold your name, or a line you wrote, for up to 8 days.</li>
     <li>The save file on your phone is also deleted when you uninstall the game, or when you clear its storage in your phone's settings. A deletion can't reach a copy in your phone's own backup to your Google account; your phone's next backup replaces it.</li>
     <li><b>What Google and Meta already received when you shared</b> is kept by them under their own policies above, which tell how to ask them to see or delete it.</li>
-    <li><b>What the crash reports and the ad service carried</b> is kept by Unity under its policy above, which tells how to ask Unity to see or delete it. Crash reports carry nothing that names you, so we cannot find yours among them; Unity keeps them for its own time under its policy. Deleting your advertising ID in your phone's settings cuts the link to what the ad service received.</li>
+    <li><b>What the crash reports and the ad service carried</b> is kept by Unity under its policy above, which tells how to ask Unity to see or delete it. Crash reports carry nothing that names you, so we cannot find yours among them; Unity keeps them for its own time under its policy. Those on our own server are deleted 90 days after the error was last seen. Deleting your advertising ID in your phone's settings cuts the link to what the ad service received.</li>
     <li><b>Purchase records</b> are kept by Google under its own policy.</li>
   </ul>
   <h2>Children</h2>
